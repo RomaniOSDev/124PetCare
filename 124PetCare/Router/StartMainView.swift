@@ -116,7 +116,7 @@ struct StartMainView: View {
     var body: some View {
         ZStack {
             // Background image
-            Image(.launcjIMG)
+            Image(.aqw)
                 .resizable()
                 .aspectRatio(contentMode: .fill)
                 .ignoresSafeArea()
