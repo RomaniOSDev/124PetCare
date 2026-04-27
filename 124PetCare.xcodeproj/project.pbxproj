@@ -29,6 +29,11 @@
 		30543A382F90251F000323B9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30543A1B2F90251F000323B9 /* ContentView.swift */; };
 		30543A392F90251F000323B9 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30543A212F90251F000323B9 /* SceneDelegate.swift */; };
 		30543A3A2F90251F000323B9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30543A222F90251F000323B9 /* ViewController.swift */; };
+		30D282B92F9FBE33008D5BDC /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282B42F9FBE33008D5BDC /* PersistenceManager.swift */; };
+		30D282BA2F9FBE33008D5BDC /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282B32F9FBE33008D5BDC /* AppRouter.swift */; };
+		30D282BB2F9FBE33008D5BDC /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282B52F9FBE33008D5BDC /* PrivacyWebView.swift */; };
+		30D282BC2F9FBE33008D5BDC /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282B62F9FBE33008D5BDC /* SaveService.swift */; };
+		30D282BD2F9FBE33008D5BDC /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282B72F9FBE33008D5BDC /* StartMainView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -57,6 +62,11 @@
 		30543A1F2F90251F000323B9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		30543A212F90251F000323B9 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		30543A222F90251F000323B9 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		30D282B32F9FBE33008D5BDC /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		30D282B42F9FBE33008D5BDC /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		30D282B52F9FBE33008D5BDC /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		30D282B62F9FBE33008D5BDC /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		30D282B72F9FBE33008D5BDC /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		746A24B52F8666350076A047 /* 124PetCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 124PetCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E5E5430E82D81F50D2DB09EB /* Pods-124PetCare.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-124PetCare.release.xcconfig"; path = "Target Support Files/Pods-124PetCare/Pods-124PetCare.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -154,8 +164,21 @@
 				30543A202F90251F000323B9 /* Main.storyboard */,
 				30543A212F90251F000323B9 /* SceneDelegate.swift */,
 				30543A222F90251F000323B9 /* ViewController.swift */,
+				30D282B82F9FBE33008D5BDC /* Router */,
 			);
 			path = 124PetCare;
+			sourceTree = "<group>";
+		};
+		30D282B82F9FBE33008D5BDC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				30D282B32F9FBE33008D5BDC /* AppRouter.swift */,
+				30D282B42F9FBE33008D5BDC /* PersistenceManager.swift */,
+				30D282B52F9FBE33008D5BDC /* PrivacyWebView.swift */,
+				30D282B62F9FBE33008D5BDC /* SaveService.swift */,
+				30D282B72F9FBE33008D5BDC /* StartMainView.swift */,
+			);
+			path = Router;
 			sourceTree = "<group>";
 		};
 		746A24AC2F8666350076A047 = {
@@ -291,6 +314,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				30543A282F90251F000323B9 /* Color+PetCare.swift in Sources */,
+				30D282B92F9FBE33008D5BDC /* PersistenceManager.swift in Sources */,
+				30D282BA2F9FBE33008D5BDC /* AppRouter.swift in Sources */,
+				30D282BB2F9FBE33008D5BDC /* PrivacyWebView.swift in Sources */,
+				30D282BC2F9FBE33008D5BDC /* SaveService.swift in Sources */,
+				30D282BD2F9FBE33008D5BDC /* StartMainView.swift in Sources */,
 				30543A292F90251F000323B9 /* View+PetCareStyle.swift in Sources */,
 				30543A2A2F90251F000323B9 /* PetModels.swift in Sources */,
 				30543A2B2F90251F000323B9 /* AppLinks.swift in Sources */,
@@ -355,7 +383,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alt.p1wl9st9csl4pc0r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -393,7 +421,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alt.p1wl9st9csl4pc0r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
